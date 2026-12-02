@@ -1,4 +1,4 @@
-# Projeto Mobilidade Urbana
+# Projeto Corte & Estilo Barbearia
 
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
