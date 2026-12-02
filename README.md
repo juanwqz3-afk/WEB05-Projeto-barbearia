@@ -3,7 +3,7 @@
 Landing page didática com vídeo (Canva), formulário (Google Forms), PDF e LGPD.
 
 ## Link público do projeto
-https://seu-usuario.github.io/projeto-mobilidade/
+https://github.com/juanwqz3-afk/WEB05-Projeto-barbearia
 
 ## Estrutura
 - index.html
